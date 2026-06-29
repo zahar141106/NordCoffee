@@ -7,11 +7,13 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header">
         <a class="logo" href="/" aria-label="NordCoffee home">NordCoffee</a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon" aria-label="Toggle menu"></label>
         <nav class="navigation">
             <a href="#shop">Shop</a>
             <a href="#about">About us</a>
@@ -19,7 +21,7 @@
         </nav>
         <button class="header-btn">Order now</button>
         <input type="checkbox" id="theme-toggle" class="theme-toggle">
-        <label for="theme-toggle" class="theme-btn" aria-label="Switch theme">Theme</label>
+        <label for="theme-toggle" class="theme-btn" aria-label="Switch theme"></label>
     </header>
 
     <main>
@@ -31,6 +33,7 @@
             </div>
             <div class="products">
                 <article class="card">
+                    <span class="card-badge">New</span>
                     <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e" alt="Ethiopia Bloom coffee beans in natural light">
                     <div class="card-body">
                         <h2>Ethiopia Bloom</h2>
@@ -38,7 +41,7 @@
                     </div>
                     <div class="card-footer">
                         <span>$18</span>
-                        <button type="button" class="card-btn">Buy now</button>
+                        <button type="button" class="card-btn" aria-label="Buy Ethiopia Bloom for $18">Buy now</button>
                     </div>
                 </article>
                 <article class="card">
@@ -49,7 +52,7 @@
                     </div>
                     <div class="card-footer">
                         <span>$20</span>
-                        <button type="button" class="card-btn">Buy now</button>
+                        <button type="button" class="card-btn" aria-label="Buy Brazil Dark for $20">Buy now</button>
                     </div>
                 </article>
                 <article class="card">
@@ -60,7 +63,7 @@
                     </div>
                     <div class="card-footer">
                         <span>$22</span>
-                        <button type="button" class="card-btn">Buy now</button>
+                        <button type="button" class="card-btn" aria-label="Buy Colombia Gold for $22">Buy now</button>
                     </div>
                 </article>
                 <article class="card">
@@ -71,7 +74,7 @@
                     </div>
                     <div class="card-footer">
                         <span>$19</span>
-                        <button type="button" class="card-btn">Buy now</button>
+                        <button type="button" class="card-btn" aria-label="Buy Kenya Sunrise for $19">Buy now</button>
                     </div>
                 </article>
                 <article class="card">
@@ -82,7 +85,7 @@
                     </div>
                     <div class="card-footer">
                         <span>$21</span>
-                        <button type="button" class="card-btn">Buy now</button>
+                        <button type="button" class="card-btn" aria-label="Buy Guatemala Fire for $21">Buy now</button>
                     </div>
                 </article>
                 <article class="card">
@@ -93,7 +96,7 @@
                     </div>
                     <div class="card-footer">
                         <span>$17</span>
-                        <button type="button" class="card-btn">Buy now</button>
+                        <button type="button" class="card-btn" aria-label="Buy Honduras Silk for $17">Buy now</button>
                     </div>
                 </article>
             </div>
